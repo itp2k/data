@@ -1,0 +1,18 @@
+Sleep & Lifestyle Dataset - Data Dictionary
+
+Variable Name              | Type         | Description
+---------------------------|--------------|--------------------------------------------------------------
+Age                        | Numeric      | Age of participant (18–65 years)
+BMI                        | Numeric      | Body Mass Index value (15–40 range, includes missing values)
+Screen_Time_Hours          | Numeric      | Average daily screen time in hours (0–10, includes missing values)
+Physical_Activity_Hours    | Numeric      | Daily physical activity duration in hours (0–5)
+Sleep_Hours                | Numeric      | Average hours of sleep per night (3–10, includes missing values)
+Gender                     | Categorical  | Gender of participant (Male, Female)
+Occupation                 | Categorical  | Participant's main professional status (Student, Employee, Unemployed, Retired)
+Caffeine_Intake            | Categorical  | Caffeine consumption level (Low, Moderate, High)
+Smoking_Habit              | Categorical  | Whether participant smokes (Yes, No)
+Alcohol_Consumption        | Categorical  | Frequency of alcohol use (Never, Occasionally, Frequently)
+Stress_Level               | Categorical  | Participant's self-reported stress level (Low, Moderate, High)
+Work_Shift                 | Categorical  | Type of work schedule (Morning, Evening, Night)
+Exercise_Routine           | Categorical  | Regularity of exercise habits (Regular, Irregular)
+Sleep_Quality              | Categorical  | Target variable: Overall sleep quality (High, Medium, Low)
